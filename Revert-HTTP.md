@@ -1,0 +1,1 @@
+The Revert HTTP option in OPNSense simply allows you to revert to the HTTP protocol, in the case of a broken certificate, or otherwise. 
