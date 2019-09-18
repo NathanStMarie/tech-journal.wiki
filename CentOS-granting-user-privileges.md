@@ -3,4 +3,4 @@
 
      ![CentOS groups command output screenshot](https://lh3.googleusercontent.com/AINNlyvvsV3vp4zdqH-bi5jMIfzRfSLm-XFf2oopLst34kM907k223bxwgK2BE-4cHszOiimQCtTUnoAKoqjh5-nznPlWusipUlVVmv2rZR0C6c8TasZ6nLgshJysvlMFnXC0XgWiEo0ahOsJHYTUUSSa5wq4S50lIHyKRZYrNyWf2GdLFQ-v53eBSq2nNSdxQyatpCSL0qaLRfTcT0soYby3MOVrD7P83-KpfH9h-3S_K-jjditTKR5ZWTAYg9GKp5Y9sn3FoGfUZacROkoyDYsmis3KLqqqKYDu-x27KKL-2f_YIe5-ScbMsWQPi80y2KYFTHpH9UBsNJwzv0iNgClp2S30oWt7PCW00DHdyyay3SoInnK-p6dSYfzyx4KBkgDrVAtNgR_hGNBt7HCU4_dpFkA0rYPRIVUAwM3ZVFGfeYBO6fOp28MuFY7u2ffIYIAYrnlYZGkWIiVqbH9vq7RIpq5JQPvVUUFvyksbAY5eBJi2gUqplxgscDCxxv2FvbboAQsQ-lk40i8K48wD6_2R-slYdBb1zgo9CR8WRnwrucP4Vw9_6XVoZXcpm7gRwj-I7uo-dfrp3OtBkb_EgiFqTj0lHk0HK3lquVEe47suaFdQDUtgzCVisAC6K830nqOFidmxYW-7p2Bu__pQVc_2JdMqJREDhoaLzJw1vz-l0XKABtjwW8=w388-h47-no)
 
-* To add a user to the `wheel` group, use the command: `usermod [user] -aG wheel`, where [user] is the user.
+* To add a user to the `wheel` group, use the command: `sudo usermod [user] -aG wheel`, where [user] is the user. 
