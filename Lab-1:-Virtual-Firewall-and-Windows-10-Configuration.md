@@ -51,5 +51,6 @@ The OpnSense firewall serves as the gateway, handling router services between a 
    * System Wizard: Configure WAN Interface 
        * RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
    * System Wizard: Set Root Password
+       * Remember what you set here, will of course need it later.
    
 
