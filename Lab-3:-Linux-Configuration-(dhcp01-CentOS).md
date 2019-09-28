@@ -9,3 +9,4 @@
     * Hostname: dhcp01-nathan
 * Add a privileged user: [CentOS privileged user](https://github.com/NathanStMarie/tech-journal/wiki/CentOS-granting-user-privileges)
 
+* You should be able to ping google.com, ad01 and fw01.
