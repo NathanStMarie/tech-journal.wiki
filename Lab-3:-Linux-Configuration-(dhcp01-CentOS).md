@@ -7,6 +7,7 @@
     * DNS: 10.0.5.5
     * Search Domain: nathan.local
     * Hostname: dhcp01-nathan
+* remember to `systemctl restart network`!
 * Add a privileged user: [CentOS privileged user](https://github.com/NathanStMarie/tech-journal/wiki/CentOS-granting-user-privileges)
 
 * You should be able to ping google.com, ad01 and fw01.
