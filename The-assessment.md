@@ -13,3 +13,4 @@ An environment that contains 4 systems:
 * [Lab 01 - Virtual Firewall and Windows 10 Configuration](https://github.com/NathanStMarie/tech-journal/wiki/Lab-1:-Virtual-Firewall-and-Windows-10-Configuration)
 * [Lab 02 - Server 2019, ADDS and DNS](https://github.com/NathanStMarie/tech-journal/wiki/Lab-2:-Server-2019,-ADDS-and-DNS)
 * [Lab 03 - Linux Configuration (dhcp01 CentOS)](https://github.com/NathanStMarie/tech-journal/wiki/Lab-3:-Linux-Configuration-(dhcp01-CentOS))
+* [Lab 04 - DHCP](https://github.com/NathanStMarie/tech-journal/wiki/Lab-4:-DHCP)
