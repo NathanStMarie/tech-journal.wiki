@@ -20,3 +20,5 @@ I feel as if the labs contain the information necessary to complete the assessme
 
 ## Order of Operations
 * Configure the Firewall
+* Configure DHCP / ADDS
+* Configure Workstation 
