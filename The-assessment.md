@@ -2,5 +2,13 @@ You know what's going on. It's the assessment.
 
 Basically, every lab up until now. 
 
-##Labs:
+The end goal:
+An environment that contains 4 systems:
+* A Windows 10 Workstation
+* An OpnSense Firewall
+* A Windows 2019 Server (acts as ADDS)
+* A CentOS DHCP Server 
+
+## Labs:
 * [Lab 01](https://github.com/NathanStMarie/tech-journal/wiki/Lab-1:-Virtual-Firewall-and-Windows-10-Configuration)
+
