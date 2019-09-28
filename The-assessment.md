@@ -9,6 +9,7 @@ An environment that contains 4 systems:
 * A Windows 2019 Server (acts as ADDS)
 * A CentOS DHCP Server 
 
+I feel as if the labs contain the information necessary to complete the assessment, however the networking 
 ## Labs:
 * [Lab 01 - Virtual Firewall and Windows 10 Configuration](https://github.com/NathanStMarie/tech-journal/wiki/Lab-1:-Virtual-Firewall-and-Windows-10-Configuration)
 * [Lab 02 - Server 2019, ADDS and DNS](https://github.com/NathanStMarie/tech-journal/wiki/Lab-2:-Server-2019,-ADDS-and-DNS)
