@@ -17,3 +17,6 @@ I feel as if the labs contain the information necessary to complete the assessme
 * [Lab 03 - Linux Configuration (dhcp01 CentOS)](https://github.com/NathanStMarie/tech-journal/wiki/Lab-3:-Linux-Configuration-(dhcp01-CentOS))
 * [Lab 04 - DHCP](https://github.com/NathanStMarie/tech-journal/wiki/Lab-4:-DHCP)
 * [Lab 05 - ADDS / Group Policy](https://github.com/NathanStMarie/tech-journal/wiki/Lab-5:-ADDS---Group-Policy)
+
+## Order of Operations
+* Configure the Firewall
