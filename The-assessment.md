@@ -14,3 +14,4 @@ An environment that contains 4 systems:
 * [Lab 02 - Server 2019, ADDS and DNS](https://github.com/NathanStMarie/tech-journal/wiki/Lab-2:-Server-2019,-ADDS-and-DNS)
 * [Lab 03 - Linux Configuration (dhcp01 CentOS)](https://github.com/NathanStMarie/tech-journal/wiki/Lab-3:-Linux-Configuration-(dhcp01-CentOS))
 * [Lab 04 - DHCP](https://github.com/NathanStMarie/tech-journal/wiki/Lab-4:-DHCP)
+* [Lab 05 - ADDS / Group Policy](https://github.com/NathanStMarie/tech-journal/wiki/Lab-5:-ADDS---Group-Policy)
