@@ -4,6 +4,7 @@
 * Then, expand forest > domains > sys-255 OU > Groups OU
 * Right click Groups, Create a new GPO
 * Right click and edit the new GPO...
+* Add the Sales-Users group to the GPO
 * Navigate to User Configuration > Preferences > Windows Settings > Drive Maps
 * Right Click Drive Maps > New > Mapped Drive
 * Under the General Tab,
