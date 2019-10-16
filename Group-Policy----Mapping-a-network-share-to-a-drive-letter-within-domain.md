@@ -1,7 +1,7 @@
 * This is for Week 7's Lab.
 
 * First, open the Group Policy Manager
-* Then, expand forest > domains > sys-255 OU > Groups OU
+* Then, expand forest > domains > sys-255 OU > Users OU
 * Right click Groups, Create a new GPO
 * Right click and edit the new GPO...
 * Add the Sales-Users group to the GPO
